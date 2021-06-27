@@ -11,7 +11,7 @@
 
 - [【Unity 入門】全方位シューティングを作る 全26回](https://baba-s.hatenablog.com/entry/2018/04/01/190000)
 - [2Dシューティングゲーム](https://github.com/unity3d-jp-tutorials/2d-shooting-game/wiki) - 公式のチュートリアルだが、内容が古いところもあるので少し注意が必要です
-- [昨年度のテキスト](https://github.com/dsuz/unity-game-dev1-2020-2nd-term/wiki)
+- [昨年度のテキスト](https://github.com/dsuz/unity-game-dev1-2nd-term-2020/wiki)
 
 **その他の参考ページ**
 
