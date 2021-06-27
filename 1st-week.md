@@ -9,7 +9,7 @@
    - プロジェクトテンプレートは 2D を選びます
    - プロジェクト名は「ゲーム開発Ⅰの第２タームで、2D シューティングゲームのプロジェクトである」ことがわかる名前を付けること
 2. アセットをインポートする
-   1. [2D Sprites pack](https://assetstore.unity.com/packages/essentials/asset-packs/2d-sprites-pack-73728)
+   1. [2D Sprites pack](https://github.com/dsuz/unity-game-dev1-2nd-term-2020/raw/master/UnityPackages/2D%20Sprites%20pack.unitypackage)
    2. [1st_week_assets.unitypackage](https://github.com/dsuz/unity-game-dev1-2nd-term-2020/raw/master/UnityPackages/1st_week_assets.unitypackage)
 3. 完成形を確認する
    - SampleShooting シーンを開いて実行する
