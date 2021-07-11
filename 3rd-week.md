@@ -17,11 +17,11 @@
        - ゲーム開発Ⅰの第２ターム、2D シューティングであることがわかるプロジェクト名にすること
   2. 以下のアセットをインポートする
      - [2D Sprites pack](https://github.com/dsuz/unity-game-dev1-2nd-term-2020/raw/master/UnityPackages/2D%20Sprites%20pack.unitypackage)
-     - [Sound FX - Retro Pack](https://assetstore.unity.com/packages/audio/sound-fx/sound-fx-retro-pack-121743)
+     - [Sound FX](https://github.com/dsuz/unity-game-dev1-2nd-term-2020/raw/master/UnityPackages/SFX.unitypackage)
      - [3rd_week_assets.unitypackage](https://github.com/dsuz/unity-game-dev1-2nd-term-2020/raw/master/UnityPackages/3rd_week_assets.unitypackage)
 - 前回のプロジェクトがある人
   - 以下のアセットをインポートする
-    - [Sound FX - Retro Pack](https://assetstore.unity.com/packages/audio/sound-fx/sound-fx-retro-pack-121743)
+    - [Sound FX](https://github.com/dsuz/unity-game-dev1-2nd-term-2020/raw/master/UnityPackages/SFX.unitypackage)
     - [3rd_week_assets.unitypackage](https://github.com/dsuz/unity-game-dev1-2nd-term-2020/raw/master/UnityPackages/3rd_week_assets.unitypackage)
 
 ## 完成形を確認する
