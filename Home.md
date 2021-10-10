@@ -25,3 +25,5 @@
 - [ゲームジャンル別制作難易度](https://www.google.com/search?q=%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%AB+%E5%88%B6%E4%BD%9C+%E9%9B%A3%E6%98%93%E5%BA%A6)
 - [paiza C# 入門編](https://paiza.jp/works/cs/primer) - 演習だけやればよいです。演習の回答が作れない時は、動画を見たり手元の教科書を見て勉強しましょう。（検索して答えを探すのは避けましょう）
 - [paiza プログラミングスキルチェック](https://paiza.jp/challenges) - D ランク問題はできるようになりましょう。B ランクまでできるとよいでしょう。
+
+[後期（第3, 4 ターム）に進む](https://github.com/dsuz/unity-game-dev1-3d-2021/wiki)
