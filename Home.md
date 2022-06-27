@@ -1,4 +1,4 @@
-[第1タームに戻る](https://github.com/dsuz/unity-game-dev1-1st-term-2021/wiki)
+[第1タームに戻る](https://github.com/dsuz/unity-game-dev1-1st-term-2022/wiki)
 
 # Unity ゲーム開発
 
