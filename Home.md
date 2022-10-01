@@ -26,4 +26,4 @@
 - [paiza C# 入門編](https://paiza.jp/works/cs/primer) - 演習だけやればよいです。演習の回答が作れない時は、動画を見たり手元の教科書を見て勉強しましょう。（検索して答えを探すのは避けましょう）
 - [paiza プログラミングスキルチェック](https://paiza.jp/challenges) - D ランク問題はできるようになりましょう。B ランクまでできるとよいでしょう。
 
-[後期（第3, 4 ターム）に進む](https://github.com/dsuz/unity-game-dev1-3d-2021/wiki)
+[後期（第3, 4 ターム）に進む](https://github.com/dsuz/unity-game-dev1-3d-2022/wiki)
