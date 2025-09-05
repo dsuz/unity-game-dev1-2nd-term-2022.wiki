@@ -39,7 +39,7 @@ Package Manager から追加できる。以下のようなカメラ制御の機�
 
 ## 参考
 
-- [Unity Cinemachine 入門1 – 自動的にキャラクターを追いかけるカメラを作る (2D/3D)](http://bboydaisuke.wp.xdomain.jp/2020/06/04/post-308/)
+- [Unity Cinemachine 入門1 – 自動的にキャラクターを追いかけるカメラを作る (2D/3D)](https://bboydaisuke.cloudfree.jp/2020/06/04/post-308/)
 
 # Tilemap
 
